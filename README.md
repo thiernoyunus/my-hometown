@@ -1,38 +1,25 @@
-<p align="center">
-  <img src=".github/assets/logo.png" width="112" alt="Visit Guinea logo" />
-</p>
+<p align="center"><img src=".github/assets/logo.png" width="112" alt="Visit Guinea app icon"></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/gradient.svg?title=Visit+Guinea&subtitle=A+country+with+unique+cultural+diversity&logo=googlemaps&mode=dark" />
-    <img alt="Visit Guinea" src="https://shieldcn.dev/header/gradient.svg?title=Visit+Guinea&subtitle=A+country+with+unique+cultural+diversity&logo=googlemaps&mode=light" />
-  </picture>
-</p>
+<h1 align="center">Visit Guinea</h1>
 
-<p align="center">
-  <a href="https://guineahometownproject.netlify.app"><img alt="Live demo" src="https://shieldcn.dev/badge/Live-Demo-22c55e.svg?variant=secondary&logo=netlify" /></a>
-  <a href="https://github.com/thiernoyunus/my-hometown"><img alt="JavaScript" src="https://shieldcn.dev/badge/JavaScript-Vanilla-f7df1e.svg?variant=secondary&logo=javascript" /></a>
-  <a href="https://github.com/thiernoyunus/my-hometown"><img alt="Last commit" src="https://shieldcn.dev/github/last-commit/thiernoyunus/my-hometown.svg?variant=secondary" /></a>
-  <a href="https://github.com/thiernoyunus/my-hometown/stargazers"><img alt="Stars" src="https://shieldcn.dev/github/stars/thiernoyunus/my-hometown.svg?variant=secondary" /></a>
-</p>
+<p align="center"><strong>A one-page travel guide to a country with unique cultural diversity.</strong></p>
 
-A one-page travel site about Guinea: top three activities to do, plus a short bio of your guide, Thierno Younoussa Diallo.
+<p align="center"><a href="https://guineahometownproject.netlify.app">Try it live</a> · Free · runs in your browser</p>
 
-**Live demo:** <https://guineahometownproject.netlify.app>
+![Visit Guinea page with the title and three activity picks: a football match, scenic spots and mosques](docs/images/my-hometown.jpg)
 
-## Getting started
+## Three things to do
 
-Install the dependencies and run the project:
+The page picks out the top three activities in Guinea: catch a football match, see breathtaking scenery, and visit beautiful mosques. A short note from your local guide closes the page.
 
-```
-npm install
-npm start
-```
+## Get started
 
-## Built with
+[Open the live page](https://guineahometownproject.netlify.app) and scroll.
 
-HTML, CSS and JavaScript, run with [Vite](https://vitejs.dev/) (see the Vite docs to learn more about configuring it).
+## Build it yourself
+
+Run `npm install`, then `npm start`.
 
 ## Credit
 
-Built as part of a [Scrimba](https://scrimba.com/courses) course. More from Scrimba: [Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack) · [Scrimba Pro](https://scrimba.com/pricing)
+Built as a [Scrimba](https://scrimba.com/courses) course project. More from Scrimba: [Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack) · [Scrimba Pro](https://scrimba.com/pricing)
